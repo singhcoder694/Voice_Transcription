@@ -1,0 +1,5 @@
+streamlit>=1.36
+streamlit-webrtc>=0.47
+faster-whisper>=1.0
+numpy>=1.26
+av>=11.0

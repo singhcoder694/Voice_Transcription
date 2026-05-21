@@ -1,0 +1,25 @@
+# Python virtualenv
+.venv/
+venv/
+
+# Bytecode / build artefacts
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+
+# Pre-downloaded Whisper weights. The models/ directory holds large
+# ctranslate2 .bin files (hundreds of MB each) which should never be
+# committed. Use `python scripts/download_whisper_models.py` to populate
+# it locally or in CI/Docker builds.
+models/
+
+# Local HuggingFace cache (if it ends up in-repo for any reason)
+.cache/
+
+# Editor / IDE state
+.vscode/
+.idea/
+*.swp
